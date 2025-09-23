@@ -4,3 +4,4 @@
 - 2025-09-19: optimize tokenURI loop
 - 2025-09-23: fix mint logic edge case
 - 2025-09-23: add metadata generation script
+- 2025-09-23: style landing page

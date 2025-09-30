@@ -7,3 +7,4 @@
 - 2025-09-23: style landing page
 - 2025-09-29: improve error handling in deploy script
 - 2025-09-29: wire up wallet connect
+- 2025-09-30: configure hardhat network

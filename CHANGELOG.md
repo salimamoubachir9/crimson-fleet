@@ -11,3 +11,4 @@
 - 2025-10-03: wire up wallet connect
 - 2025-10-03: style landing page
 - 2025-10-06: fix nonce handling in mint
+- 2025-10-06: add collection config
